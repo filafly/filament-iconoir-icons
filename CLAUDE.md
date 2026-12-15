@@ -18,7 +18,9 @@ Uses Laravel Pint for PHP code formatting. Run this before committing any PHP ch
 - Update: `composer update`
 
 ### Testing
-No test suite is currently configured. When adding tests, update this section with the appropriate test commands.
+`composer test` runs the PHPUnit + Testbench suite. The ship gate runs `npm test`, which runs composer update then PHPUnit.
+
+`IconoirIconsTest::test_every_filament_alias_is_mapped` fails when a new Filament release adds an alias: map it in `$iconMap` as an alias string (some `*IconAlias` constants only exist in later releases). Iconoir has no heading, subscript or superscript icons; those are listed in the test's `UNMAPPED` and keep Filament's own glyphs.
 
 ## Architecture and Code Structure
 
