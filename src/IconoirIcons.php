@@ -177,7 +177,9 @@ class IconoirIcons extends IconSet
 
         // Aliases from later Filament 4.x and 5.x releases. Keys are alias strings, not *IconAlias
         // constants, because some constants only exist in later releases. Iconoir has no heading
-        // (h1-h6), subscript or superscript icons, so those keep Filament's own toolbar glyphs.
+        // (h1-h6), subscript or superscript icons, and no icons that tell the table and grid
+        // insert-before/after and delete-row/column actions apart, so those keep Filament's
+        // own toolbar glyphs.
         // Forms
         'forms::components.builder.actions.edit' => Iconoir::Edit,
         'forms::components.modal-table-select.actions.select' => Iconoir::CursorPointer,
@@ -200,8 +202,6 @@ class IconoirIcons extends IconSet
         'forms:components.rich-editor.toolbar.custom-blocks' => Iconoir::Cube,
         'forms:components.rich-editor.toolbar.details' => Iconoir::ExpandLines,
         'forms:components.rich-editor.toolbar.grid' => Iconoir::ViewColumns2,
-        'forms:components.rich-editor.toolbar.grid_add_column_after' => Iconoir::GridPlus,
-        'forms:components.rich-editor.toolbar.grid_add_column_before' => Iconoir::GridPlus,
         'forms:components.rich-editor.toolbar.grid_delete' => Iconoir::GridXmark,
         'forms:components.rich-editor.toolbar.grid_delete_column' => Iconoir::GridMinus,
         'forms:components.rich-editor.toolbar.highlight' => Iconoir::FillColor,
@@ -216,17 +216,10 @@ class IconoirIcons extends IconSet
         'forms:components.rich-editor.toolbar.small' => Iconoir::TextArrowsUpDown,
         'forms:components.rich-editor.toolbar.strike' => Iconoir::Strikethrough,
         'forms:components.rich-editor.toolbar.table' => Iconoir::Table,
-        'forms:components.rich-editor.toolbar.table_add_column_after' => Iconoir::Table2Columns,
-        'forms:components.rich-editor.toolbar.table_add_column_before' => Iconoir::Table2Columns,
-        'forms:components.rich-editor.toolbar.table_add_row_after' => Iconoir::TableRows,
-        'forms:components.rich-editor.toolbar.table_add_row_before' => Iconoir::TableRows,
         'forms:components.rich-editor.toolbar.table_delete' => Iconoir::Trash,
-        'forms:components.rich-editor.toolbar.table_delete_column' => Iconoir::GridMinus,
-        'forms:components.rich-editor.toolbar.table_delete_row' => Iconoir::GridMinus,
         'forms:components.rich-editor.toolbar.table_merge_cells' => Iconoir::Collapse,
         'forms:components.rich-editor.toolbar.table_split_cell' => Iconoir::SplitArea,
         'forms:components.rich-editor.toolbar.table_toggle_header_cell' => Iconoir::ViewGrid,
-        'forms:components.rich-editor.toolbar.table_toggle_header_row' => Iconoir::TableRows,
         'forms:components.rich-editor.toolbar.text-color' => Iconoir::ColorFilter,
         'forms:components.rich-editor.toolbar.underline' => Iconoir::Underline,
         'forms:components.rich-editor.toolbar.undo' => Iconoir::Undo,

@@ -18,8 +18,9 @@ use ReflectionClass;
 class IconoirIconsTest extends TestCase
 {
     /**
-     * Rich editor buttons Iconoir has no icon for. Filament draws these with its own
-     * fi-o-* glyphs (not Heroicons), which stay distinct where one Iconoir icon would not.
+     * Rich editor buttons Iconoir has no distinct icon for (headings, sub/superscript, and
+     * table/grid insert-before/after and delete-row/column, which would look identical).
+     * Filament draws these with its own fi-o-* glyphs (not Heroicons), which stay distinct.
      */
     private const UNMAPPED = [
         'forms:components.rich-editor.toolbar.h1',
@@ -30,6 +31,15 @@ class IconoirIconsTest extends TestCase
         'forms:components.rich-editor.toolbar.h6',
         'forms:components.rich-editor.toolbar.subscript',
         'forms:components.rich-editor.toolbar.superscript',
+        'forms:components.rich-editor.toolbar.grid_add_column_after',
+        'forms:components.rich-editor.toolbar.grid_add_column_before',
+        'forms:components.rich-editor.toolbar.table_add_column_after',
+        'forms:components.rich-editor.toolbar.table_add_column_before',
+        'forms:components.rich-editor.toolbar.table_add_row_after',
+        'forms:components.rich-editor.toolbar.table_add_row_before',
+        'forms:components.rich-editor.toolbar.table_delete_column',
+        'forms:components.rich-editor.toolbar.table_delete_row',
+        'forms:components.rich-editor.toolbar.table_toggle_header_row',
     ];
 
     /**
